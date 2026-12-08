@@ -5,7 +5,7 @@ export default function ProductList({
   items,
   selectedId,
   onSelect,
-  emptyTitle = 'Дропи ще не додано.',
+  emptyTitle = 'товари ще не додано.',
 }) {
   if (items.length === 0) {
     return <EmptyState title={emptyTitle} />

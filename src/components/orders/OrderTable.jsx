@@ -103,7 +103,7 @@ export default function OrderTable({ orders, items, isMutating, highlightId }) {
               transition: 'all 0.3s ease'
             }}
           >
-            {/* Ліва частина: номер, статус, головний товар, кнопка "Ще N" та загальна сума внизу */}
+            {/* Ліва частина: номер, статус, головний товар та загальна сума внизу */}
             <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
                 <button
@@ -218,7 +218,7 @@ export default function OrderTable({ orders, items, isMutating, highlightId }) {
                 </div>
               </div>
 
-              {/* Розгорнутий список додаткових товарів (без дублювання першого) */}
+              {/* Розгорнутий список додаткових товарів */}
               {isExpanded && extraItems.length > 0 && (
                 <div style={{
                   background: '#fafafa',
@@ -394,7 +394,7 @@ export default function OrderTable({ orders, items, isMutating, highlightId }) {
         )
       })}
 
-      {/* МОДАЛЬНЕ ВІКНО ПІДТВЕРДЖЕННЯ СКАСУВАННЯ */}
+      {/* ВІКНО ПІДТВЕРДЖЕННЯ СКАСУВАННЯ */}
       {orderToCancel && (
         <div
           onClick={() => setOrderToCancel(null)}

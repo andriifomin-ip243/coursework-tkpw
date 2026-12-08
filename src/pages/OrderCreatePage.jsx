@@ -484,7 +484,7 @@ ${cartSummaryText}${formData.comment.trim() ? `\n\nКоментар клієнт
               fontFamily: 'inherit'
             }}
           >
-            &lsaquo; Повернутися назад
+            Повернутися назад
           </button>
         </div>
 

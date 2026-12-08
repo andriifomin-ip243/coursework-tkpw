@@ -3,7 +3,7 @@ export const apparelItems = [
     id: '1',
     name: 'Футболка "Street Toxic: Dragon"',
     collection: 'Street Toxic',
-    category: 'Футболки', // Додали поле category для фільтрації
+    category: 'Футболки',
     price: 950,
     status: 'available',
     statusLabel: 'В наявності',
@@ -119,7 +119,7 @@ export const apparelItems = [
   ]
   },
   {
-    id: '10', // важливо зробити рядком, щоб useParams() чітко знаходив за ID
+    id: '10',
     name: 'Шкарпетки високі "MERA Classic"',
     category: 'Аксесуари',
     collection: 'ESSENTIALS',

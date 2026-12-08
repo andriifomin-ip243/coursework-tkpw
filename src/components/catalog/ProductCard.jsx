@@ -71,7 +71,7 @@ export default function ProductCard({ item }) {
         boxShadow: 'none'
       }}
     >
-      {/* Фото товару або фірмова заглушка з посиланням на сторінку */}
+      {/* Фото товару */}
       <Link to={`/catalog/${item.id}`} style={{ display: 'block', textDecoration: 'none' }}>
         <div className="product-image-placeholder" style={{ position: 'relative', overflow: 'hidden', opacity: isSoldOut ? 0.75 : 1 }}>
           {imageUrl ? (

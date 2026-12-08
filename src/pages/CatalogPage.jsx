@@ -20,7 +20,6 @@ export default function CatalogPage({ items, selectedId, onSelect }) {
   const [searchParams, setSearchParams] = useSearchParams()
   const [isSidebarOpen, setIsSidebarOpen] = useState(true)
   
-  // Мапа для перетворення ID з URL у назви категорій
   const categoryMap = {
     'hoodies': 'Худі',
     'tshirts': 'Футболки',
@@ -30,7 +29,6 @@ export default function CatalogPage({ items, selectedId, onSelect }) {
     'accessories': 'Аксесуари'
   }
 
-  // Зворотна мапа для оновлення URL при кліку на кнопки в каталозі
   const reverseCategoryMap = {
     'Худі': 'hoodies',
     'Футболки': 'tshirts',
@@ -40,7 +38,6 @@ export default function CatalogPage({ items, selectedId, onSelect }) {
     'Аксесуари': 'accessories'
   }
 
-  // Читаємо категорію прямо з URL у момент рендеру
   const urlCategoryParam = searchParams.get('category')
   const selectedCategory = categoryMap[urlCategoryParam] || 'Усі товари'
 
@@ -52,7 +49,6 @@ export default function CatalogPage({ items, selectedId, onSelect }) {
     visibleItems,
   } = useProductFilters(items)
 
-  // Фільтруємо товари за категорією та ставимо розпродані в кінець
   const filteredByCategoryItems = visibleItems
     .filter((item) => {
       if (selectedCategory === 'Усі товари') return true
@@ -67,7 +63,6 @@ export default function CatalogPage({ items, selectedId, onSelect }) {
     })
     .map((entry) => entry.item)
 
-  // Список категорій для сайдбару в каталозі
   const categories = [
     'Усі товари', 
     'Футболки', 
@@ -79,7 +74,6 @@ export default function CatalogPage({ items, selectedId, onSelect }) {
   ]
 
   function handleCategoryChange(cat) {
-    // Створюємо копію поточних параметрів з URL, щоб не втратити 'available' чи 'q'
     const nextParams = new URLSearchParams(searchParams)
 
     if (cat === 'Усі товари') {
@@ -94,7 +88,6 @@ export default function CatalogPage({ items, selectedId, onSelect }) {
   return (
     <div className="catalog-page-container" style={{ paddingBottom: '60px' }}>
       
-      {/* КНОПКА ОКРЕМО НАВЕРХУ (Зафіксована зліва над панеллю) */}
       <div style={{ 
         position: 'sticky',
         top: '90px',
@@ -137,7 +130,6 @@ export default function CatalogPage({ items, selectedId, onSelect }) {
         </button>
       </div>
 
-      {/* Головна сітка: якщо сайдбар відкритий — є колонка 260px, якщо закритий — її немає взагалі */}
       <div style={{ 
         display: 'grid', 
         gridTemplateColumns: isSidebarOpen ? '260px 1fr' : '1fr', 
@@ -146,11 +138,10 @@ export default function CatalogPage({ items, selectedId, onSelect }) {
         transition: 'grid-template-columns 0.3s ease'
       }}>
         
-        {/* ЛІВА ПАНЕЛЬ КАТЕГОРІЙ (Показується тільки коли відкрита) */}
         {isSidebarOpen && (
           <aside className="catalog-sidebar" style={{ 
             position: 'sticky',
-            top: '145px', // Трохи нижче зафіксованої кнопки
+            top: '145px',
             alignSelf: 'start',
             display: 'flex',
             flexDirection: 'column',
@@ -197,7 +188,6 @@ export default function CatalogPage({ items, selectedId, onSelect }) {
           </aside>
         )}
 
-        {/* ПРАВА КОЛОНКА (Сітка товарів) */}
         <main className="catalog-content">
           <ProductList
             items={filteredByCategoryItems}

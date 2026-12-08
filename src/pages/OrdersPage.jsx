@@ -27,7 +27,6 @@ export default function OrdersPage({ items }) {
   return (
     <div className="orders-page" style={{ maxWidth: '1200px', margin: '0 auto', padding: '28px 20px' }}>
 
-      {/* ЕДИНА ПАНЕЛЬ КЕРУВАННЯ: Вкладки + Пошук посередині + Кнопка справа */}
       <div
         style={{
           display: 'flex',
@@ -44,7 +43,7 @@ export default function OrdersPage({ items }) {
         }}
       >
 
-        {/* 1. Вкладки статусів зліва */}
+        {/* Вкладки статусів */}
         <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
           {[
             { id: 'all', label: 'Усі замовлення' },
@@ -76,7 +75,7 @@ export default function OrdersPage({ items }) {
           })}
         </div>
 
-        {/* 2. Пошуковий рядок посередині */}
+        {/* Пошуковий рядок */}
         <div style={{ flex: 1, maxWidth: '380px', minWidth: '240px' }}>
           <input
             type="text"
@@ -97,7 +96,7 @@ export default function OrdersPage({ items }) {
           />
         </div>
 
-        {/* 3. Кнопка створення замовлення справа */}
+        {/* Кнопка створення замовлення */}
         <div>
           <Link
             to="/catalog"

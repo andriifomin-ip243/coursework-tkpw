@@ -30,10 +30,9 @@ body {
   padding: 1.5rem;
 }
 
-/* --- Шапка сайту (MERA) --- */
 .site-header {
   width: 100%;
-  background: #fff; /* або колір твого фону шапки */
+  background: #fff; 
   border-bottom: 1px solid #eaeaea;
   position: sticky;
   top: 0;
@@ -41,7 +40,7 @@ body {
 }
 
 .site-header-container {
-  max-width: 1260px; /* трохи ширше, щоб залишити красиві поля по 30px */
+  max-width: 1260px; 
   margin: 0 auto;
   padding: 0 30px;
   display: flex;
@@ -63,7 +62,6 @@ body {
   opacity: 0.85;
 }
 
-/* Навігація */
 .nav-list {
   display: flex;
   align-items: center;
@@ -94,7 +92,6 @@ body {
   font-weight: 600;
 }
 
-/* Пошук та іконки в шапці */
 .site-header-actions {
   display: flex;
   align-items: center;
@@ -152,7 +149,6 @@ section {
   margin-block: 2rem;
 }
 
-/* --- Сітка товарів (фікс розтягування завдяки auto-fill) --- */
 .product-grid,
 .featured-grid {
   list-style: none;
@@ -163,7 +159,6 @@ section {
   gap: 24px;
 }
 
-/* --- Картка товару --- */
 .product-card {
   background-color: #ffffff;
   border: 1px solid #eaeaea;
@@ -309,7 +304,6 @@ section {
   color: #c5221f;
 }
 
-/* --- Hero Banner --- */
 .home-page {
   max-width: 1400px;
   margin: 0 auto;
@@ -379,7 +373,6 @@ section {
   transform: translateY(-2px);
 }
 
-/* --- Двоколонковий макет Каталогу --- */
 .catalog-page-container {
   max-width: 1400px;
   margin: 0 auto;
@@ -502,7 +495,6 @@ section {
   margin: 0;
 }
 
-/* --- Кнопки загальні --- */
 .app-button {
   padding: 10px 18px;
   border-radius: 6px;
@@ -528,7 +520,6 @@ section {
   cursor: not-allowed;
 }
 
-/* --- Виїзний кошик (Cart Drawer) --- */
 .cart-drawer-overlay {
   position: fixed;
   top: 0;
@@ -649,7 +640,6 @@ section {
   to { transform: translateX(0); }
 }
 
-/* Footer */
 .site-footer {
   margin-top: 3rem;
   border-top: 1px solid #eaeaea;
@@ -659,7 +649,6 @@ section {
   text-align: center;
 }
 
-/* --- АДАПТИВНІСТЬ ШАПКИ (SiteHeader) --- */
 .site-header {
   border-bottom: 1px solid #eaeaea;
   background: #fff;
@@ -677,7 +666,7 @@ section {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  flex-wrap: wrap; /* Дозволяє елементам переноситися на мобільних */
+  flex-wrap: wrap; 
 }
 
 .site-title {
@@ -695,7 +684,6 @@ section {
   flex-wrap: wrap;
 }
 
-/* Пошуковий рядок адаптивний */
 .search-box {
   display: flex;
   align-items: center;
@@ -713,7 +701,6 @@ section {
   width: 160px;
 }
 
-/* Іконки дій */
 .icon-btn {
   background: none;
   border: none;
@@ -731,7 +718,6 @@ section {
   background: #f0f0f0;
 }
 
-/* --- АДАПТИВНІСТЬ СІТКИ КАТАЛОГУ --- */
 .catalog-layout {
   display: grid;
   grid-template-columns: 260px 1fr;
@@ -739,7 +725,6 @@ section {
   align-items: start;
 }
 
-/* Медіазапит для мобільних телефонів (екрани менше 768px) */
 @media (max-width: 768px) {
   .site-header-container {
     flex-direction: column;
@@ -760,7 +745,6 @@ section {
     width: 100%;
   }
 
-  /* Каталог на телефоні стає в одну колонку */
   .catalog-layout {
     grid-template-columns: 1fr;
     gap: 16px;

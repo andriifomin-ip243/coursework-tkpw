@@ -174,7 +174,7 @@ ${formData.comment}`
               fontFamily: 'inherit'
             }}
           >
-            &lsaquo; Повернутися до заявки
+            Повернутися до заявки
           </button>
         </div>
 

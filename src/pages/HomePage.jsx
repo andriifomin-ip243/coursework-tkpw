@@ -95,7 +95,7 @@ export default function HomePage() {
 
   return (
     <div className="home-page" style={{ overflowX: 'hidden' }}>
-      {/* Головний банер на всю ширину впритул до шапки */}
+      {/* Головний банер */}
       <section
         className="hero-section-full hero-full-width"
         style={{
@@ -122,7 +122,7 @@ export default function HomePage() {
               Просто одяг
             </h2>
             <p className="hero-desc" style={{ fontSize: '15px', color: '#374151', lineHeight: 1.6, marginBottom: '24px' }}>
-              Футболки, худі та аксесуари з дизайнами, які мають свій настрій
+              Футболки, худі, аксесуари та інше
             </p>
             <div className="hero-actions">
               <Link

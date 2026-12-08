@@ -129,7 +129,6 @@ export default function OrderDetailsPage({ items }) {
         </p>
       )}
 
-      {/* Основна картка інформації */}
       <div style={{ background: '#fff', borderRadius: '16px', padding: '28px', border: '1px solid #eaeaea', boxShadow: '0 4px 20px rgba(0,0,0,0.02)', display: 'flex', flexDirection: 'column', gap: '24px' }}>
 
         {/* БЛОК УСІХ ЗАМОВЛЕНИХ ТОВАРІВ */}
@@ -185,7 +184,7 @@ export default function OrderDetailsPage({ items }) {
           </div>
         </div>
 
-        {/* СТИЛІЗОВАНІ БЛОКИ ІНФОРМАЦІЇ */}
+        {/* БЛОКИ ІНФОРМАЦІЇ */}
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: '16px' }}>
 
           <div style={{ background: '#fafafa', padding: '16px', borderRadius: '12px', border: '1px solid #eceef2', display: 'flex', flexDirection: 'column', gap: '4px' }}>
@@ -289,7 +288,7 @@ export default function OrderDetailsPage({ items }) {
         </div>
       </div>
 
-      {/* МОДАЛЬНЕ ВІКНО ПІДТВЕРДЖЕННЯ СКАСУВАННЯ */}
+      {/* ВІКНО ПІДТВЕРДЖЕННЯ СКАСУВАННЯ */}
       {showDeleteModal && (
         <div
           onClick={() => setShowDeleteModal(false)}
